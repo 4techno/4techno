@@ -8,14 +8,14 @@
 <br/>
 
 <!-- REAL-TIME METRIC BADGES -->
-<a href="https://github.com/4techno">
-  <img src="https://komarev.com/ghpvc/?username=4techno&label=Profile%20Views&color=2563eb&style=flat-square" alt="Profile Views"/>
+<a href="https://github.com/4techengineering">
+  <img src="https://komarev.com/ghpvc/?username=4techengineering&label=Profile%20Views&color=2563eb&style=flat-square" alt="Profile Views"/>
 </a>
-<a href="https://github.com/4techno?tab=repositories">
-  <img src="https://img.shields.io/github/repo-size/4techno/4techno?style=flat-square&color=0284c7&label=Repository" alt="Repo Size"/>
+<a href="https://github.com/4techengineering?tab=repositories">
+  <img src="https://img.shields.io/github/repo-size/4techengineering/4techengineering?style=flat-square&color=0284c7&label=Repository" alt="Repo Size"/>
 </a>
-<a href="https://github.com/4techno?tab=followers">
-  <img src="https://img.shields.io/github/followers/4techno?style=flat-square&color=3b82f6&label=Followers" alt="Followers"/>
+<a href="https://github.com/4techengineering?tab=followers">
+  <img src="https://img.shields.io/github/followers/4techengineering?style=flat-square&color=3b82f6&label=Followers" alt="Followers"/>
 </a>
 <a href="https://4tech-9cy.pages.dev">
   <img src="https://img.shields.io/badge/Live_Portfolio-4tech--9cy.pages.dev-f97316?style=flat-square&logo=cloudflarepages&logoColor=white" alt="Live Portfolio"/>
@@ -29,7 +29,7 @@
 
 <!-- CYBERNETIC ASCII HOLOGRAPHIC AVATAR -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/4techno/4techno/main/assets/vashir-ascii-motion.gif" width="100%" alt="Mohammed Vashir - Cybernetic ASCII Motion Hologram" />
+  <img src="https://raw.githubusercontent.com/4techengineering/4techengineering/main/assets/vashir-ascii-motion.gif" width="100%" alt="Mohammed Vashir - Cybernetic ASCII Motion Hologram" />
 </div>
 
 <br/>
@@ -86,38 +86,38 @@
 
 <div align="center">
 
-<a href="https://github.com/4techno/4tech-website">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techno&repo=4tech-website&theme=tokyonight&hide_border=true&border_radius=6"/>
+<a href="https://github.com/4techengineering/4tech-website">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=4tech-website&theme=tokyonight&hide_border=true&border_radius=6"/>
 </a>
-<a href="https://github.com/4techno/antenna-pattern-analyzer">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techno&repo=antenna-pattern-analyzer&theme=tokyonight&hide_border=true&border_radius=6"/>
-</a>
-
-<a href="https://github.com/4techno/robotic-arm-kinematics">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techno&repo=robotic-arm-kinematics&theme=tokyonight&hide_border=true&border_radius=6"/>
-</a>
-<a href="https://github.com/4techno/embedded-telemetry-protocol">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techno&repo=embedded-telemetry-protocol&theme=tokyonight&hide_border=true&border_radius=6"/>
+<a href="https://github.com/4techengineering/antenna-pattern-analyzer">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=antenna-pattern-analyzer&theme=tokyonight&hide_border=true&border_radius=6"/>
 </a>
 
-<a href="https://github.com/4techno/ai-chat-assistant">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techno&repo=ai-chat-assistant&theme=tokyonight&hide_border=true&border_radius=6"/>
+<a href="https://github.com/4techengineering/robotic-arm-kinematics">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=robotic-arm-kinematics&theme=tokyonight&hide_border=true&border_radius=6"/>
 </a>
-<a href="https://github.com/4techno/anime-3d-experience">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techno&repo=anime-3d-experience&theme=tokyonight&hide_border=true&border_radius=6"/>
-</a>
-<a href="https://github.com/4techno/4tech-nextgen">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techno&repo=4tech-nextgen&theme=tokyonight&hide_border=true&border_radius=6"/>
-</a>
-<a href="https://github.com/4techno/python-automation-toolkit">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techno&repo=python-automation-toolkit&theme=tokyonight&hide_border=true&border_radius=6"/>
+<a href="https://github.com/4techengineering/embedded-telemetry-protocol">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=embedded-telemetry-protocol&theme=tokyonight&hide_border=true&border_radius=6"/>
 </a>
 
-<a href="https://github.com/4techno/shas-det">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techno&repo=shas-det&theme=tokyonight&hide_border=true&border_radius=6"/>
+<a href="https://github.com/4techengineering/ai-chat-assistant">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=ai-chat-assistant&theme=tokyonight&hide_border=true&border_radius=6"/>
 </a>
-<a href="https://github.com/4techno/jarvis-assistant">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techno&repo=jarvis-assistant&theme=tokyonight&hide_border=true&border_radius=6"/>
+<a href="https://github.com/4techengineering/anime-3d-experience">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=anime-3d-experience&theme=tokyonight&hide_border=true&border_radius=6"/>
+</a>
+<a href="https://github.com/4techengineering/4tech-nextgen">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=4tech-nextgen&theme=tokyonight&hide_border=true&border_radius=6"/>
+</a>
+<a href="https://github.com/4techengineering/python-automation-toolkit">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=python-automation-toolkit&theme=tokyonight&hide_border=true&border_radius=6"/>
+</a>
+
+<a href="https://github.com/4techengineering/shas-det">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=shas-det&theme=tokyonight&hide_border=true&border_radius=6"/>
+</a>
+<a href="https://github.com/4techengineering/jarvis-assistant">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=jarvis-assistant&theme=tokyonight&hide_border=true&border_radius=6"/>
 </a>
 
 </div>
@@ -145,7 +145,7 @@ _____|_____|_____
 ### 🌐 3D Isometric Contribution Landscape
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/4techno/4techno/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Isometric Contribution Graph" />
+  <img src="https://raw.githubusercontent.com/4techengineering/4techengineering/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Isometric Contribution Graph" />
 </div>
 
 ---
@@ -155,9 +155,9 @@ _____|_____|_____
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4techno/4techno/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/4techno/4techno/output/github-snake.svg" />
-  <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/4techno/4techno/output/github-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4techengineering/4techengineering/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/4techengineering/4techengineering/output/github-snake.svg" />
+  <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/4techengineering/4techengineering/output/github-snake-dark.svg" width="100%" />
 </picture>
 
 </div>
@@ -168,14 +168,14 @@ _____|_____|_____
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=4techno&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&border_radius=6" />
-<img width="49%" src="https://streak-stats.demolab.com?user=4techno&theme=tokyonight&hide_border=true&border_radius=6" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=4techengineering&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&border_radius=6" />
+<img width="49%" src="https://streak-stats.demolab.com?user=4techengineering&theme=tokyonight&hide_border=true&border_radius=6" />
 
 <br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=4techno&layout=donut&theme=tokyonight&hide_border=true&langs_count=8&border_radius=6" />
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=4techengineering&layout=donut&theme=tokyonight&hide_border=true&langs_count=8&border_radius=6" />
 &nbsp;
-<img width="52%" src="https://github-readme-activity-graph.vercel.app/graph?username=4techno&theme=tokyo-night&hide_border=true&area=true&border_radius=6" />
+<img width="52%" src="https://github-readme-activity-graph.vercel.app/graph?username=4techengineering&theme=tokyo-night&hide_border=true&area=true&border_radius=6" />
 
 </div>
 
@@ -185,7 +185,7 @@ _____|_____|_____
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=4techno&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6"/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=4techengineering&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6"/>
 
 </div>
 
@@ -213,8 +213,8 @@ _____|_____|_____
   <img src="https://img.shields.io/badge/Live_Portfolio-4tech--9cy.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
 </a>
 &nbsp;
-<a href="https://github.com/4techno">
-  <img src="https://img.shields.io/badge/GitHub-4techno-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/4techengineering">
+  <img src="https://img.shields.io/badge/GitHub-4techengineering-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/mohammed-vashir-793b89378/">

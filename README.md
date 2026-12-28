@@ -113,6 +113,13 @@
   <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techno&repo=python-automation-toolkit&theme=tokyonight&hide_border=true&border_radius=6"/>
 </a>
 
+<a href="https://github.com/4techno/shas-det">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techno&repo=shas-det&theme=tokyonight&hide_border=true&border_radius=6"/>
+</a>
+<a href="https://github.com/4techno/jarvis-assistant">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techno&repo=jarvis-assistant&theme=tokyonight&hide_border=true&border_radius=6"/>
+</a>
+
 </div>
 
 ---

@@ -1,236 +1,141 @@
-<!-- HERO HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=10,18,28,38&height=220&section=header&text=Mohammed%20Vashir&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Systems%20Engineer%20%C2%B7%20Robotics%20%C2%B7%20AI%20%C2%B7%20Full%20Stack%20Architecture&descAlignY=58&descSize=17&descColor=60a5fa"/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Embedded+Systems+%26+Robotics+Controllers;Engineering+Full-Stack+Platforms+with+Next.js+%26+Python;Developing+Autonomous+AI+Agents+%26+Tool+Gateways;Solving+Complex+Engineering+Challenges+with+Clean+Code)](https://git.io/typing-svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Mohammed Vashir — 4TECH Engineering" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
 <br/>
 
-<!-- REAL-TIME METRIC BADGES -->
-<a href="https://github.com/4techengineering">
-  <img src="https://komarev.com/ghpvc/?username=4techengineering&label=Profile%20Views&color=2563eb&style=flat-square" alt="Profile Views"/>
-</a>
-<a href="https://github.com/4techengineering?tab=repositories">
-  <img src="https://img.shields.io/github/repo-size/4techengineering/4techengineering?style=flat-square&color=0284c7&label=Repository" alt="Repo Size"/>
-</a>
-<a href="https://github.com/4techengineering?tab=followers">
-  <img src="https://img.shields.io/github/followers/4techengineering?style=flat-square&color=3b82f6&label=Followers" alt="Followers"/>
-</a>
 <a href="https://4tech-9cy.pages.dev">
-  <img src="https://img.shields.io/badge/Live_Portfolio-4tech--9cy.pages.dev-f97316?style=flat-square&logo=cloudflarepages&logoColor=white" alt="Live Portfolio"/>
+  <img src="https://img.shields.io/badge/Portfolio-4tech--9cy.pages.dev-E11D48?style=flat-square&logo=cloudflarepages&logoColor=white" alt="Portfolio" />
 </a>
-<img src="https://img.shields.io/badge/Status-Shipping%20Code-10b981?style=flat-square" alt="Status"/>
-<img src="https://img.shields.io/badge/Focus-Robotics%20%26%20AI-8b5cf6?style=flat-square" alt="Focus"/>
-
-</div>
-
-<br/>
-
-<!-- CYBERNETIC ASCII HOLOGRAPHIC AVATAR -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/4techengineering/4techengineering/main/assets/vashir-ascii-motion.gif" width="100%" alt="Mohammed Vashir - Cybernetic ASCII Motion Hologram" />
-</div>
-
-<br/>
-
----
-
-### 💻 Developer Workstation & Neofetch
-
-```bash
-┌─[ vashir@core ] - [ ~/workspace ]
-└─$ neofetch --developer
-```
-
-```yaml
-  OS:           Arch Linux / Windows 11 Pro
-  Host:         Custom Workstation (Core i7 / RTX / 32GB RAM)
-  Shell:        zsh / powershell 7.4
-  Editor:       VS Code / Neovim
-  Primary_Lang: Python · C++ · TypeScript
-  Disciplines:  Embedded Systems · Robotics Kinematics · Full-Stack Web
-  Flagship:     4tech Engineering Platform (https://4tech-9cy.pages.dev)
-  Hardware_Bus: UART · SPI · I2C · CAN · Serial USB
-  Active_Work:  Automated antenna measurement & autonomous AI gateways
-  Uptime:       Continuous learning & building
-```
-
----
-
-### 🛠️ Technical Arsenal & Ecosystem
-
-<div align="center">
-
-**Languages & Low-Level Systems**
-<br/>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,ts,js,bash,linux&theme=dark" />
-
-<br/><br/>
-
-**Web Platforms, APIs & Microservices**
-<br/>
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,fastapi,flask&theme=dark" />
-
-<br/><br/>
-
-**Databases, Cloud & DevOps Infrastructure**
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase,redis,docker,git,postman&theme=dark" />
-
-</div>
-
----
-
-### 🚀 Production & Open Source Repositories
-
-<div align="center">
-
-<a href="https://github.com/4techengineering/4tech-website">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=4tech-website&theme=tokyonight&hide_border=true&border_radius=6"/>
+&nbsp;
+<a href="https://www.linkedin.com/in/mohammed-vashir-793b89378/">
+  <img src="https://img.shields.io/badge/LinkedIn-Mohammed%20Vashir-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://github.com/4techengineering/antenna-pattern-analyzer">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=antenna-pattern-analyzer&theme=tokyonight&hide_border=true&border_radius=6"/>
+&nbsp;
+<a href="mailto:mohammedvashir75@gmail.com">
+  <img src="https://img.shields.io/badge/Email-mohammedvashir75%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
 </a>
-
-<a href="https://github.com/4techengineering/robotic-arm-kinematics">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=robotic-arm-kinematics&theme=tokyonight&hide_border=true&border_radius=6"/>
-</a>
-<a href="https://github.com/4techengineering/embedded-telemetry-protocol">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=embedded-telemetry-protocol&theme=tokyonight&hide_border=true&border_radius=6"/>
-</a>
-
-<a href="https://github.com/4techengineering/ai-chat-assistant">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=ai-chat-assistant&theme=tokyonight&hide_border=true&border_radius=6"/>
-</a>
-<a href="https://github.com/4techengineering/anime-3d-experience">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=anime-3d-experience&theme=tokyonight&hide_border=true&border_radius=6"/>
-</a>
-<a href="https://github.com/4techengineering/4tech-nextgen">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=4tech-nextgen&theme=tokyonight&hide_border=true&border_radius=6"/>
-</a>
-<a href="https://github.com/4techengineering/python-automation-toolkit">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=python-automation-toolkit&theme=tokyonight&hide_border=true&border_radius=6"/>
-</a>
-
-<a href="https://github.com/4techengineering/shas-det">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=shas-det&theme=tokyonight&hide_border=true&border_radius=6"/>
-</a>
-<a href="https://github.com/4techengineering/jarvis-assistant">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=4techengineering&repo=jarvis-assistant&theme=tokyonight&hide_border=true&border_radius=6"/>
+&nbsp;
+<a href="https://github.com/4techengineering?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-15%20Public-1F2937?style=flat-square&logo=github&logoColor=white" alt="Repositories" />
 </a>
 
 </div>
 
 ---
 
-### 🎮 Interactive Break: Developer Tic-Tac-Toe
+### About
 
-> *Click any available square to test your strategy!*
+Founder of **4TECH Engineering** based in **Tamil Nadu, India**. I design and build end-to-end engineering systems spanning microcontroller firmware, robotics kinematics, RF instrumentation, on-device machine learning, and production web platforms.
 
-```
-     |     |     
-  X  |  O  |  X  
-_____|_____|_____
-     |     |     
-  O  |  X  |  O  
-_____|_____|_____
-     |     |     
-  X  |     |  X  
-     |     |     
-```
+- **Currently building:** embedded measurement hardware (`Pico 2 W` / `ESP32` / `STM32`), local voice/tool-calling AI agents, and interactive engineering workspaces on Next.js 16.
+- **Core priorities:** deterministic firmware, strict data validation, clean documentation, and reproducible builds.
 
 ---
 
-### 🌐 3D Isometric Contribution Landscape
+### Featured Systems
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/4techengineering/4techengineering/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Isometric Contribution Graph" />
-</div>
+| Repository | Domain | Summary | Stack |
+| :--- | :--- | :--- | :--- |
+| **[4tech-website](https://github.com/4techengineering/4tech-website)** | Web Platform | Flagship 4TECH engineering site with 15 project case studies, Observe / Devtools / Deploy workbench tools, Idea Studio assistant, and Firestore rules. | `Next.js 16` · `TypeScript` · `Firebase` · `Cloudflare` |
+| **[shas-det](https://github.com/4techengineering/shas-det)** | Embedded / Edge ML | **Sha's Det v3.1** — Pico 2 W food freshness detector with MQ-137 / MQ-3 / IR sensors, ILI9341 touch UI, 15-tree random forest classifier, Wi-Fi AP Web UI, and full docs. | `CircuitPython` · `Random Forest` · `HTML` |
+| **[jarvis-assistant](https://github.com/4techengineering/jarvis-assistant)** | AI Agents | Dual-target voice & tool-calling assistant: offline Linux desktop (`Vosk`, `Piper`, `llama.cpp`) plus Android `Termux:API` automation agent. | `Python` · `Vosk` · `llama.cpp` · `Termux` |
+| **[antenna-pattern-analyzer](https://github.com/4techengineering/antenna-pattern-analyzer)** | RF Engineering | Automated radiation pattern analyzer with polar plotting and 3 dB beamwidth calculation. | `Python` |
+| **[robotic-arm-kinematics](https://github.com/4techengineering/robotic-arm-kinematics)** | Robotics | Inverse kinematics solver, trajectory planning, and stepper coordinate protocol for articulated arms. | `Python` |
+| **[embedded-telemetry-protocol](https://github.com/4techengineering/embedded-telemetry-protocol)** | Firmware | Lightweight binary packet serialization, framing, and `CRC16` verification for `ESP32` / `STM32` links. | `Python` · `ESP32` · `STM32` |
+
+<details>
+<summary><b>Additional Repositories & Prototypes (8)</b></summary>
+
+<br/>
+
+| Repository | Focus | Primary Language |
+| :--- | :--- | :--- |
+| **[4tech-nextgen](https://github.com/4techengineering/4tech-nextgen)** | Immersive 3D WebGL engineering showcase with `Matter.js` physics, FPS diagnostics, and `PDFKit` brief generation. | `JavaScript` · `Three.js` |
+| **[4tech-editorial](https://github.com/4techengineering/4tech-editorial)** | Monochrome halftone dot-matrix editorial edition of the 4TECH site. | `HTML` · `CSS` |
+| **[anime-3d-experience](https://github.com/4techengineering/anime-3d-experience)** | Interactive WebGL shader sandbox with procedural 3D simplex/curl noise and JSON preset export. | `JavaScript` · `React 19` · `Three.js` |
+| **[ai-chat-assistant](https://github.com/4techengineering/ai-chat-assistant)** | AI chat assistant and tool execution gateway. | `Python` |
+| **[python-automation-toolkit](https://github.com/4techengineering/python-automation-toolkit)** | Python utilities for system monitoring, file processing, and API workflows. | `Python` |
+| **[galaxy-portfolio](https://github.com/4techengineering/galaxy-portfolio)** | Space-themed personal portfolio built with React and Tailwind CSS. | `TypeScript` |
+| **[neural-image-generator](https://github.com/4techengineering/neural-image-generator)** | Prompt orchestration interface for generative image workflows. | `Python` |
+| **[web3-dashboard](https://github.com/4techengineering/web3-dashboard)** | Real-time crypto and Web3 analytics dashboard. | `TypeScript` |
+
+</details>
 
 ---
 
-### 🐍 Contribution Activity Snake Game
+### Architecture
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
+  <img alt="Systems Architecture — Hardware to Cloud" src="./assets/architecture-dark.svg" width="100%" />
+</picture>
+
+---
+
+### Technical Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Embedded & RF** | Raspberry Pi Pico 2 W · ESP32 · STM32 · CircuitPython · C / C++ · UART · SPI · I2C · CAN · CRC16 · Sensor Acquisition · Stepper Control |
+| **Languages** | Python · TypeScript · JavaScript · C / C++ · Bash · PowerShell |
+| **Web & Graphics** | Next.js 16 · React 19 · Tailwind CSS · Three.js · Matter.js · Node.js · Express 5 · FastAPI · Flask |
+| **AI, Data & Cloud** | Vosk · Piper · llama.cpp · Edge Random Forest · Firebase / Firestore · Cloudflare Pages · PostgreSQL · MongoDB · Redis · Docker · GitHub Actions |
+
+---
+
+### Contribution Activity
 
 <div align="center">
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=4techengineering&bg_color=0D1117&color=8B949E&line=E11D48&point=F43F5E&area=true&area_color=E11D48&hide_border=true&radius=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=4techengineering&bg_color=FFFFFF&color=59636E&line=BE123C&point=E11D48&area=true&area_color=BE123C&hide_border=true&radius=8" />
+  <img alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=4techengineering&bg_color=0D1117&color=8B949E&line=E11D48&point=F43F5E&area=true&area_color=E11D48&hide_border=true&radius=8" width="60%" />
+</picture>
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=4techengineering&hide_border=true&background=0D1117&stroke=21262D&ring=E11D48&fire=F43F5E&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=E11D48&sideLabels=8B949E&dates=8B949E&border_radius=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=4techengineering&hide_border=true&background=FFFFFF&stroke=D0D7DE&ring=BE123C&fire=E11D48&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=BE123C&sideLabels=59636E&dates=59636E&border_radius=8" />
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=4techengineering&hide_border=true&background=0D1117&stroke=21262D&ring=E11D48&fire=F43F5E&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=E11D48&sideLabels=8B949E&dates=8B949E&border_radius=8" width="38%" />
+</picture>
+
+<br/><br/>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4techengineering/4techengineering/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/4techengineering/4techengineering/output/github-snake.svg" />
-  <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/4techengineering/4techengineering/output/github-snake-dark.svg" width="100%" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/4techengineering/4techengineering/output/github-snake-dark.svg" width="100%" />
 </picture>
 
 </div>
 
----
-
-### 📊 Performance & Repository Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=4techengineering&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&border_radius=6" />
-<img width="49%" src="https://streak-stats.demolab.com?user=4techengineering&theme=tokyonight&hide_border=true&border_radius=6" />
+<details>
+<summary><b>3D Contribution Landscape</b></summary>
 
 <br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=4techengineering&layout=donut&theme=tokyonight&hide_border=true&langs_count=8&border_radius=6" />
-&nbsp;
-<img width="52%" src="https://github-readme-activity-graph.vercel.app/graph?username=4techengineering&theme=tokyo-night&hide_border=true&area=true&border_radius=6" />
-
-</div>
-
----
-
-### 🏆 Achievement Showcase
-
 <div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=4techengineering&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6"/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg" />
+    <img alt="3D Isometric Contribution Graph" src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
+  </picture>
 </div>
+
+</details>
 
 ---
 
-### 🎧 Coding Soundstage & State
+### Connect
 
-```json
-{
-  "focus_mode": "Active Engineering",
-  "ambient_sound": "Synthwave / Lo-Fi Deep Focus",
-  "ide_theme": "Tokyo Night Storm",
-  "coffee_level": "Optimal",
-  "code_state": "All tests passing, ready for production"
-}
-```
+For embedded hardware collaborations, engineering projects, or technical enquiries:
 
----
-
-### 📬 Connect & Collaborate
-
-<div align="center">
-
-<a href="https://4tech-9cy.pages.dev">
-  <img src="https://img.shields.io/badge/Live_Portfolio-4tech--9cy.pages.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://github.com/4techengineering">
-  <img src="https://img.shields.io/badge/GitHub-4techengineering-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/mohammed-vashir-793b89378/">
-  <img src="https://img.shields.io/badge/LinkedIn-Mohammed_Vashir-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:mohammedvashir75@gmail.com">
-  <img src="https://img.shields.io/badge/Email-mohammedvashir75%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=10,18,28,38&height=120&section=footer"/>
-
-</div>
+- **Website:** [4tech-9cy.pages.dev](https://4tech-9cy.pages.dev)
+- **LinkedIn:** [linkedin.com/in/mohammed-vashir-793b89378](https://www.linkedin.com/in/mohammed-vashir-793b89378/)
+- **Email:** [mohammedvashir75@gmail.com](mailto:mohammedvashir75@gmail.com)

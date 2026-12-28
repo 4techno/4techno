@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 226" width="920" height="226" role="img" aria-label="Systems Architecture — Hardware to Cloud">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="225" rx="12" fill="#0D1117" stroke="#21262D"/>
+  <text x="32" y="34" class="mono" font-size="10.5" font-weight="600" fill="#F43F5E" letter-spacing="1.4">SYSTEMS ARCHITECTURE  ·  HARDWARE → FIRMWARE → PLATFORM</text>
+
+  <!-- Tier 01 -->
+  <rect x="32" y="50" width="264" height="148" rx="8" fill="#131922" stroke="#263041"/>
+  <text x="50" y="74" class="mono" font-size="10" font-weight="700" fill="#F43F5E">01  /  EDGE &amp; HARDWARE</text>
+  <text x="50" y="96" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">Acquisition &amp; Actuation</text>
+  <line x1="50" y1="108" x2="278" y2="108" stroke="#212936"/>
+  <text x="50" y="129" class="sans" font-size="12" fill="#9AA4B2">• Pico 2 W · ESP32 · STM32</text>
+  <text x="50" y="149" class="sans" font-size="12" fill="#9AA4B2">• MQ-137 / MQ-3 / IR sensors</text>
+  <text x="50" y="169" class="sans" font-size="12" fill="#9AA4B2">• ILI9341 TFT + XPT2046 touch</text>
+  <text x="50" y="187" class="sans" font-size="12" fill="#9AA4B2">• Stepper &amp; RF positioners</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="296" y1="124" x2="322" y2="124" stroke="#F43F5E" stroke-width="1.5"/>
+  <polygon points="328,124 320,119.5 320,128.5" fill="#F43F5E"/>
+
+  <!-- Tier 02 -->
+  <rect x="328" y="50" width="264" height="148" rx="8" fill="#131922" stroke="#263041"/>
+  <text x="346" y="74" class="mono" font-size="10" font-weight="700" fill="#F43F5E">02  /  CONTROL &amp; INTELLIGENCE</text>
+  <text x="346" y="96" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">Firmware, Protocols &amp; ML</text>
+  <line x1="346" y1="108" x2="574" y2="108" stroke="#212936"/>
+  <text x="346" y="129" class="sans" font-size="12" fill="#9AA4B2">• Binary framing &amp; CRC16 telemetry</text>
+  <text x="346" y="149" class="sans" font-size="12" fill="#9AA4B2">• On-device Random Forest ML</text>
+  <text x="346" y="169" class="sans" font-size="12" fill="#9AA4B2">• Robotic arm inverse kinematics</text>
+  <text x="346" y="187" class="sans" font-size="12" fill="#9AA4B2">• Vosk · Piper · llama.cpp agents</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="592" y1="124" x2="618" y2="124" stroke="#F43F5E" stroke-width="1.5"/>
+  <polygon points="624,124 616,119.5 616,128.5" fill="#F43F5E"/>
+
+  <!-- Tier 03 -->
+  <rect x="624" y="50" width="264" height="148" rx="8" fill="#131922" stroke="#263041"/>
+  <text x="642" y="74" class="mono" font-size="10" font-weight="700" fill="#F43F5E">03  /  PLATFORM &amp; DELIVERY</text>
+  <text x="642" y="96" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">Web, 3D &amp; Cloud Services</text>
+  <line x1="642" y1="108" x2="870" y2="108" stroke="#212936"/>
+  <text x="642" y="129" class="sans" font-size="12" fill="#9AA4B2">• Next.js 16 &amp; React 19 apps</text>
+  <text x="642" y="149" class="sans" font-size="12" fill="#9AA4B2">• Three.js &amp; Matter.js viewports</text>
+  <text x="642" y="169" class="sans" font-size="12" fill="#9AA4B2">• Cloudflare Pages &amp; Firebase</text>
+  <text x="642" y="187" class="sans" font-size="12" fill="#9AA4B2">• Automated CI &amp; typed APIs</text>
+</svg>

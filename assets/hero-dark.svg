@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 210" width="920" height="210" role="img" aria-label="Mohammed Vashir — 4TECH Engineering">
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#18202C" stroke-width="0.8"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0A0D12" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="920" height="210" rx="12"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="920" height="210" fill="#0A0D12"/>
+    <rect width="920" height="210" fill="url(#grid)"/>
+    <rect width="920" height="210" fill="url(#glow)"/>
+    <rect x="0" y="0" width="4" height="210" fill="url(#accent)"/>
+
+    <!-- Minimal geometric PCB / node motif on the right -->
+    <g stroke="#2B3648" stroke-width="1.2" fill="none" opacity="0.85">
+      <path d="M 710 54 L 760 54 L 784 78 L 856 78"/>
+      <path d="M 730 98 L 790 98 L 816 124 L 880 124"/>
+      <path d="M 754 142 L 800 142 L 820 122"/>
+      <path d="M 784 78 L 784 36 L 832 36"/>
+      <path d="M 856 78 L 856 106 L 888 106"/>
+      <rect x="748" y="46" width="14" height="14" rx="2" stroke="#E11D48" stroke-opacity="0.7" fill="#0A0D12"/>
+      <circle cx="710" cy="54" r="3.5" fill="#0A0D12" stroke="#475569"/>
+      <circle cx="832" cy="36" r="3.5" fill="#0A0D12" stroke="#E11D48"/>
+      <circle cx="856" cy="78" r="4" fill="#E11D48" stroke="#F43F5E"/>
+      <circle cx="730" cy="98" r="3.5" fill="#0A0D12" stroke="#475569"/>
+      <circle cx="880" cy="124" r="3.5" fill="#0A0D12" stroke="#475569"/>
+      <circle cx="754" cy="142" r="3.5" fill="#0A0D12" stroke="#475569"/>
+      <circle cx="888" cy="106" r="3" fill="#0A0D12" stroke="#E11D48" stroke-opacity="0.7"/>
+      <rect x="782" y="135" width="38" height="14" rx="7" stroke="#2B3648" fill="#0F141C"/>
+      <text x="801" y="145" text-anchor="middle" class="mono" font-size="7.5" fill="#8B949E" stroke="none">4TECH</text>
+    </g>
+
+    <!-- Primary typography -->
+    <text x="40" y="48" class="mono" font-size="11" font-weight="600" fill="#F43F5E" letter-spacing="1.8">4TECH ENGINEERING  ·  @4techengineering</text>
+    <text x="40" y="92" class="sans" font-size="36" font-weight="700" fill="#F0F6FC" letter-spacing="-0.6">Mohammed Vashir</text>
+    <text x="40" y="117" class="sans" font-size="14" fill="#9AA4B2">Systems Engineer building embedded firmware, robotics control,</text>
+    <text x="40" y="136" class="sans" font-size="14" fill="#9AA4B2">RF instrumentation, edge ML, and full-stack web platforms.</text>
+
+    <!-- Bottom metadata bar -->
+    <line x1="40" y1="154" x2="880" y2="154" stroke="#1E2633" stroke-width="1"/>
+
+    <text x="40" y="174" class="mono" font-size="9.5" fill="#6E7681" letter-spacing="1">ROLE</text>
+    <text x="40" y="191" class="sans" font-size="12.5" font-weight="500" fill="#E6EDF3">Founder, 4TECH Engineering</text>
+
+    <text x="275" y="174" class="mono" font-size="9.5" fill="#6E7681" letter-spacing="1">DISCIPLINES</text>
+    <text x="275" y="191" class="sans" font-size="12.5" font-weight="500" fill="#E6EDF3">Embedded · Robotics · RF · Edge ML · Web</text>
+
+    <text x="585" y="174" class="mono" font-size="9.5" fill="#6E7681" letter-spacing="1">LOCATION</text>
+    <text x="585" y="191" class="sans" font-size="12.5" font-weight="500" fill="#E6EDF3">Tamil Nadu, India</text>
+
+    <text x="745" y="174" class="mono" font-size="9.5" fill="#6E7681" letter-spacing="1">PORTFOLIO</text>
+    <text x="745" y="191" class="mono" font-size="12" fill="#F43F5E">4tech-9cy.pages.dev</text>
+  </g>
+  <rect x="0.5" y="0.5" width="919" height="209" rx="12" fill="none" stroke="#21262D" stroke-width="1"/>
+</svg>
